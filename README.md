@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hola, soy Alex Villalobos 👋
 
-<!--
-**alexmattvillalobos/alexmattvillalobos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy ingeniero electricista de Paraguay, interesado en redes de distribución, movilidad eléctrica y herramientas de simulación.
 
-Here are some ideas to get you started:
+Actualmente desarrollo mi investigación de maestría sobre la planificación de estaciones de carga para vehículos eléctricos y exploro el uso de OpenDSS y Python para el análisis de redes eléctricas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+También me interesa aprender sobre inteligencia artificial local y desarrollar aplicaciones que faciliten el trabajo técnico y el aprendizaje.
+
+## Hi, I'm Alex 👋
+
+I'm an electrical engineer from Paraguay interested in power distribution networks, electric mobility and simulation tools.
+
+My master's research focuses on planning electric vehicle charging stations. I'm exploring OpenDSS and Python for power distribution analysis, as well as local AI and tools for technical work and learning.
